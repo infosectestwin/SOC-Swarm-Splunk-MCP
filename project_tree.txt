@@ -1,0 +1,54 @@
+Folder PATH listing for volume Windows 
+Volume serial number is 7297-630F
+C:.
+|   .env.example
+|   main.py
+|   project_tree.txt
+|   requirements.txt
+|   Splunk.License
+|   
++---.claude
+|       settings.local.json
+|       
++---agents
+|       base_agent.py
+|       endpoint_agent.py
+|       executive_report_agent.py
+|       identity_agent.py
+|       incident_commander.py
+|       __init__.py
+|       
++---captureimgs
+|       1-MCPApp.png
+|       1-mcplist.png
+|       2-tools.png
+|       
++---config
+|       settings.py
+|       __init__.py
+|       
++---dataset
+|       soc_swarm_events.ndjson
+|       
++---demo
+|       scenario.py
+|       
++---models
+|       investigation.py
+|       __init__.py
+|       
++---prompts
+|       __init__.py
+|       
++---tests
+|       test_agents.py
+|       __init__.py
+|       
++---tools
+|       splunk_mcp.py
+|       __init__.py
+|       
+\---utils
+        formatter.py
+        __init__.py
+        
